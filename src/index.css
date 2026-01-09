@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+html {
+  color-scheme: light;
+}
+
+:root {
+  --bg: 219 228 201;
+  --paper: 250 233 236;
+  --ink: 10 10 10;
+  --yellow: 255 212 0;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+html.dark {
+  --bg: 6 30 41;
+  --paper: 52 52 52;
+  --ink: 244 241 232;
+  --yellow: 255 212 0;
+}
+
+body {
+  margin: 0;
+  background: rgb(var(--bg) / 1);
+  color: rgb(var(--ink) / 1);
+  font-family: theme(fontFamily.display);
+}
+
+::selection {
+  background: rgb(var(--yellow) / 1);
+  color: rgb(var(--ink) / 1);
+}
+
+:focus-visible {
+  outline: 3px solid rgb(var(--ink) / 1);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.001ms !important;
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
