@@ -17,7 +17,7 @@ export default function Button({
   ...props
 }) {
   const base =
-    'inline-flex items-center justify-center gap-2 border-3 border-ink font-mono text-sm px-4 py-2 shadow-brutalSm select-none'
+    'inline-flex items-center justify-center gap-2 border-3 border-ink font-mono text-sm px-4 py-2  select-none'
 
   const press = {
     scale: 0.96,
@@ -39,7 +39,7 @@ export default function Button({
       whileTap={!disabled ? press : undefined}
       whileHover={!disabled ? hover : undefined}
       className={`${base} ${intentStyles[intent] || intentStyles.default} ${
-        disabled ? 'opacity-60 cursor-not-allowed shadow-none translate-x-0 translate-y-0' : ''
+        disabled ? 'opacity-60 cursor-not-allowed  translate-x-0 translate-y-0' : ''
       } ${className}`}
       {...props}
     >

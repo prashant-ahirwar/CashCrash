@@ -15,7 +15,7 @@ export default function BrutalProgress({ value = 0, intent = 'ok', labelLeft, la
         </div>
       )}
 
-      <div className="h-4 w-full border-3 border-ink bg-bg shadow-brutalSm">
+      <div className="h-4 w-full border-3 border-ink bg-bg ">
         <motion.div
           className={`h-full ${fill}`}
           initial={{ width: 0 }}

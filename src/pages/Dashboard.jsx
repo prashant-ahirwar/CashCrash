@@ -199,7 +199,7 @@ export default function Dashboard() {
               title="Total spending"
               className={budgetState === 'over' ? 'bg-red text-paper' : ''}
               right={
-                <div className="font-mono text-xs border-3 border-ink bg-paper text-ink px-2 py-1 shadow-brutalSm">
+                <div className="font-mono text-xs border-3 border-ink bg-paper text-ink px-2 py-1">
                   This month
                 </div>
               }
@@ -231,7 +231,7 @@ export default function Dashboard() {
               <div className="md:col-span-2 flex items-end gap-3">
                 <div className="flex-1 font-mono text-xs">
                   <div className="mb-1">Truth:</div>
-                  <div className="border-3 border-ink bg-bg px-3 py-2 shadow-brutalSm">
+                  <div className="border-3 border-ink bg-bg px-3 py-2">
                     {budgetState === 'over'
                       ? 'Over budget. Loud red mode.'
                       : budgetState === 'warn'
@@ -260,7 +260,7 @@ export default function Dashboard() {
                 <select
                   value={category}
                   onChange={(e) => setCategory(e.target.value)}
-                  className={`w-full border-3 border-ink bg-paper px-3 py-2 font-mono text-sm shadow-brutalSm focus:outline-none ${
+                  className={`w-full border-3 border-ink bg-paper px-3 py-2 font-mono text-sm focus:outline-none ${
                     errors.category ? 'border-red' : ''
                   }`}
                 >
@@ -305,7 +305,7 @@ export default function Dashboard() {
             }
           >
             {expenses.length === 0 ? (
-              <div className="border-3 border-ink bg-bg p-4 shadow-brutalSm">
+              <div className="border-3 border-ink bg-bg p-4">
                 <div className="text-lg font-bold">No data.</div>
                 <div className="mt-1 font-mono text-xs">
                   Add an expense. Let the dashboard judge you.
@@ -318,7 +318,7 @@ export default function Dashboard() {
                     <div className="min-w-0">
                       <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
                         <div className="font-bold">{formatMoney(e.amount)}</div>
-                        <div className="font-mono text-xs border-3 border-ink bg-bg px-2 py-1 shadow-brutalSm">
+                        <div className="font-mono text-xs border-3 border-ink bg-bg px-2 py-1">
                           {e.category}
                         </div>
                         <div className="font-mono text-xs opacity-70">
@@ -374,7 +374,7 @@ export default function Dashboard() {
                   />
                 </div>
 
-                <div className="mt-4 border-3 border-ink bg-bg p-3 shadow-brutalSm font-mono text-xs">
+                <div className="mt-4 border-3 border-ink bg-bg p-3 font-mono text-xs">
                   {monthlyBudget <= 0
                     ? 'Set a budget to compute burn rate.'
                     : burn.burnRate >= 1.15

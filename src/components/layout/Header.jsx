@@ -8,7 +8,7 @@ export default function Header() {
   const toggleTheme = useThemeStore((s) => s.toggleTheme)
 
   return (
-    <header className="border-3 border-ink bg-paper shadow-brutal">
+    <header className="border-3 border-ink bg-paper ">
       <div className="flex w-full items-center justify-between gap-4 px-6 py-4">
         <motion.div
           initial={{ opacity: 0, y: 8 }}
@@ -16,7 +16,7 @@ export default function Header() {
           transition={{ duration: 0.18, ease: [0.2, 0.9, 0.2, 1] }}
           className="flex items-center gap-3"
         >
-          <div className="grid h-11 w-11 place-items-center border-3 border-ink bg-yellow shadow-brutalSm">
+          <div className="grid h-11 w-11 place-items-center border-3 border-ink bg-yellow ">
             <WalletMinimal className="h-6 w-6" />
           </div>
           <div>

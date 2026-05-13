@@ -63,7 +63,7 @@ export default function MonthlyChart({ items }) {
       initial={{ opacity: 0, y: 10 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.18, ease: [0.2, 0.9, 0.2, 1] }}
-      className="border-3 border-ink bg-bg p-4 shadow-brutalSm"
+      className="border-3 border-ink bg-bg p-4 "
     >
       {items.length === 0 ? <div className="font-mono text-xs">No history yet.</div> : <Bar data={data} options={options} />}
     </motion.div>

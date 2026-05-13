@@ -27,7 +27,7 @@ export default function ToastHost() {
             animate={{ x: 0, opacity: 1, scale: 1 }}
             exit={{ x: 60, opacity: 0, scale: 0.98 }}
             transition={{ duration: 0.14, ease: [0.2, 0.9, 0.2, 1] }}
-            className={`mb-3 border-3 border-ink shadow-brutalSm ${intentClass[t.intent] || intentClass.info}`}
+            className={`mb-3 border-3 border-ink ${intentClass[t.intent] || intentClass.info}`}
             role="status"
             aria-live="polite"
           >
@@ -44,7 +44,7 @@ export default function ToastHost() {
 
                 <button
                   onClick={() => dismissToast(t.id)}
-                  className="shrink-0 border-3 border-ink bg-paper px-2 py-1 font-mono text-xs shadow-brutalSm"
+                  className="shrink-0 border-3 border-ink bg-paper px-2 py-1 font-mono text-xs"
                   aria-label="Dismiss toast"
                 >
                   ×

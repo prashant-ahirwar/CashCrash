@@ -11,7 +11,7 @@ export default function SlamAlert({ show, intent = 'danger', title, message, rig
           animate={{ y: 0, opacity: 1, scale: 1 }}
           exit={{ y: -12, opacity: 0, scale: 0.98 }}
           transition={{ duration: 0.14, ease: [0.2, 0.9, 0.2, 1] }}
-          className={`border-3 border-ink shadow-brutal ${bg}`}
+          className={`border-3 border-ink ${bg}`}
           role="status"
           aria-live="polite"
         >

@@ -12,7 +12,7 @@ export default function Input({
   ...props
 }) {
   const base =
-    'w-full border-3 border-ink bg-paper px-3 py-2 font-mono text-sm shadow-brutalSm focus:outline-none dark:bg-paper dark:text-ink'
+    'w-full border-3 border-ink bg-paper px-3 py-2 font-mono text-sm focus:outline-none dark:bg-paper dark:text-ink'
 
   return (
     <label className={`block ${className}`}>
